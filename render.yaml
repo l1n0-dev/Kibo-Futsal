@@ -1,0 +1,16 @@
+# Publicação em um único serviço (site + multiplayer) no Render.
+services:
+  - type: web
+    name: kf-futsal
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: TRUST_PROXY
+        value: "1"
