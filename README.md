@@ -1,6 +1,6 @@
 # Kibō Futsal
 
-Futsal online visto de cima, no navegador, com servidor autoritativo. Versão 0.1.0.
+Futsal online visto de cima, no navegador, com servidor autoritativo. Versão 0.0.0. PROTOTIPO INICIAL
 
 ## O que funciona
 
