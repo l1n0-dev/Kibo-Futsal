@@ -1,4 +1,4 @@
-# KF Futsal
+# Kibō Futsal
 
 Futsal online visto de cima, no navegador, com servidor autoritativo. Versão 0.1.0.
 
